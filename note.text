@@ -1,0 +1,37 @@
+گرفتن آیتم‌های سبد خرید کاربر
+
+ساخت Order
+
+ذخیره در جدول orders
+وضعیت: pending
+ساخت OrderItem ها
+
+برای هر دوره داخل سبد
+ذخیره در order_items با قیمت همان لحظه
+ساخت Payment
+
+در جدول payments
+اتصال به order_id
+وضعیت: pending
+درخواست به درگاه پرداخت
+
+ارسال amount و callbackUrl
+گرفتن trackId یا authority
+ریدایرکت کاربر به درگاه
+
+بعد از پرداخت:
+
+درگاه → callback می‌زند به سایت
+
+تأیید پرداخت از درگاه
+
+آپدیت Payment
+
+status = paid
+ذخیره ref_id و card_number
+آپدیت Order
+
+status = paid
+ساخت Enrollment برای دوره‌ها
+
+نمایش فاکتور (invoice)
